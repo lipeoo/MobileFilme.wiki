@@ -12,8 +12,8 @@
 ![MapaNavegacao](https://github.com/user-attachments/assets/2fb2d631-ac06-4316-b7bf-145f247ea254)
 
 
-  #### Tela inicial ->  Tela de informação do Filme
-  #### Tela de informação do filme -> Tela inicial
+   Tela inicial ->  Tela de informação do Filme
+   Tela de informação do filme -> Tela inicial
   
 # Descrição detalhada da aplicação 
 Apresenta os filmes inspirações por meio de uma lista criada a mão, a tela inicial é composta por diversos Cards cada um com os filmes expecificados.
