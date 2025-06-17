@@ -12,7 +12,7 @@
 ![MapaNavegacao](https://github.com/user-attachments/assets/2fb2d631-ac06-4316-b7bf-145f247ea254)
 
 
-   Tela inicial ->  Tela de informação do Filme
+   Tela inicial ->  Tela de informação do Filme<br>
    Tela de informação do filme -> Tela inicial
   
 # Descrição detalhada da aplicação 
