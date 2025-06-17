@@ -1,5 +1,7 @@
 
 ### Tela Inicial
+Cada filme aparece em forma de card com imagem, nome, avaliação e data de lançamento. Ao tocar em um card, o usuário é levado para uma tela de detalhes sobre o filme.
+
 ```dart
 
 import "package:flutter/material.dart";
@@ -136,6 +138,19 @@ class ListaFilmes extends StatelessWidget {
 
 ```
 ### Tela dos filmes
+
+Este código define a tela de detalhes de um filme no aplicativo. Quando o usuário toca em um card da lista, ele é direcionado para esta tela, que mostra:
+
+- A imagem principal do filme
+
+- Título, data, gênero e avaliação
+
+- Galeria de imagens
+
+- Um botão para assistir ao trailer
+
+- Informações como sinopse, direção, estúdio e elenco
+
 ```dart
 
 import "package:flutter/material.dart";
@@ -290,6 +305,17 @@ class DetalhesFilme extends StatelessWidget {
 ```
 
 ### Classe dos filmes
+
+A classe Filme é um modelo de dados que representa um filme no aplicativo. Ela contém todas as informações necessárias sobre um filme, como:
+
+- Nome, sinopse, direção, empresa e elenco
+
+- Gênero e data de lançamento
+
+- Link do trailer e imagens da galeria
+
+- Avaliação (nota) e imagem principal
+
 ```dart
 
 class Filme{
