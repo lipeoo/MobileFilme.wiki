@@ -8,6 +8,10 @@ https://github.com/user-attachments/assets/b3f655fb-1d72-45bb-9296-fedaa2bc4fc5
 
 [Vídeo aplicativo](https://drive.google.com/file/d/1YdsodoHE8gkcUcqHiDVeUD-e9jJ8QNOI/view?usp=sharing)
 
+## Diagrama de classes
+
+![Classe UML](https://github.com/user-attachments/assets/cb16ab87-edd4-4510-91bb-1af0c92dfc9e)
+
 ## Sumário
 
 1. [Aplicativo](https://github.com/lipeoo/MobileFilme/wiki/Aplicativo)<br>
