@@ -1,4 +1,3 @@
-# Imagens prototipo
 
 ### Tela inicial
 
