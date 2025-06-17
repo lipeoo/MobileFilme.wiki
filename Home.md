@@ -6,6 +6,7 @@ Aplicativo mobile onde mostra os filmes referências para o jogo da amostra cult
 https://github.com/user-attachments/assets/b3f655fb-1d72-45bb-9296-fedaa2bc4fc5
 
 
+[Vídeo aplicativo](https://drive.google.com/file/d/1YdsodoHE8gkcUcqHiDVeUD-e9jJ8QNOI/view?usp=sharing)
 
 ## Sumário
 
